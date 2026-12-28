@@ -799,6 +799,21 @@
             "Odaline [C]",
             "Todone [C]"
         ]
+    },
+    "kivvurbian": {
+        "type": "simple",
+        "male": [
+            "Pîyû",
+            "Cûpû",
+            "Ûredû",
+            "Otû",
+            "Alyotû",
+            "Sutû",
+            "Uzû",
+            "Êfotû",
+            "Efotitû",
+            "Vêtyishû"
+        ]
     }
 }
 
