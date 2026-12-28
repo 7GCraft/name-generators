@@ -679,29 +679,31 @@
             "Sedoc [C]"
         ]
     },
-    "tayapatan": {
+    "cazabatan": {
         "type": "simple",
         "male": [
-            "Daya",
-            "Tahyana",
-            "Galudiya",
-            "Prabava",
-            "Abimanu",
-            "Tahya",
-            "Budiana",
-            "Datmika",
-            "Adidaya",
-            "Baskala",
-            "Esak [C]",
-            "Rion [C]",
-            "Toveya [C]",
-            "Asir [C]",
-            "Avram [C]",
-            "Ipabra [C]",
-            "Yosip [C]",
-            "Mihey [C]",
-            "Stipan [C]",
-            "Sarok [C]"
+            "Iharta",
+            "Iribta",
+            "Birvadarminta",
+            "Dvi",
+            "Itihna",
+            "Darmavilan",
+            "Darma",
+            "Ihila",
+            "Idizana",
+            "Gintir"
+        ],
+        "female": [
+            "Tri",
+            "Dzatmizati",
+            "Ihanti",
+            "Megavati",
+            "Vangi",
+            "Rininghih",
+            "Vilan",
+            "Itari",
+            "Betari",
+            "Rati"
         ]
     },
     "dendlovian": {
