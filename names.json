@@ -830,16 +830,28 @@
     "nortrahian": {
         "type": "simple",
         "male": [
-            "Watsu",
-            "Hatsär",
-            "Veishärhts",
+            "Watu",
+            "Hatär",
+            "Veishärht",
             "Sráúr",
-            "Waruniutsei",
-            "Wótshäri",
+            "Waruniutei",
+            "Wóthäri",
             "Härsman",
-            "Särtsioh",
-            "Surtsvartsu",
+            "Särtiox",
+            "Surtvartu",
             "Hnáu"
+        ],
+        "female": [
+            "Sutsart",
+            "Tunarsart",
+            "Sutrúna",
+            "Veishurs",
+            "Warvata",
+            "Niuteihata",
+            "Rusmut",
+            "Watanmuot",
+            "Räsihit",
+            "Rahahit"
         ]
     }
 }
